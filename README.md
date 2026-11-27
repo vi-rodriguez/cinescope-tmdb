@@ -134,12 +134,22 @@ firebase deploy --only hosting
 
 ## Capturas de pantalla
 
-Las siguientes imágenes muestran el diseño de CineScope en sus dos versiones.
-
 ### Versión de escritorio
 
-![CineScope - Versión de escritorio](docs/capturas/escritorio.png)
+![Escritorio 1](docs/capturas/escritorio-1.png)
+
+![Escritorio 2](docs/capturas/escritorio-2.png)
+
+![Escritorio 3](docs/capturas/escritorio-3.png)
+
+![Escritorio 4](docs/capturas/escritorio-4.png)
 
 ### Versión móvil
 
-![CineScope - Versión móvil](docs/capturas/movil.png)
+![Móvil 1](docs/capturas/movil-1.png)
+
+![Móvil 2](docs/capturas/movil-2.png)
+
+![Móvil 3](docs/capturas/movil-3.png)
+
+![Móvil 4](docs/capturas/movil-4.png)
